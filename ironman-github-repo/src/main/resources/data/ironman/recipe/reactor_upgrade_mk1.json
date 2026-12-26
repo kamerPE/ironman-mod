@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BSB",
+    "GCG",
+    "BSB"
+  ],
+  "key": {
+    "B": { "item": "create:brass_ingot" },
+    "S": { "item": "create:shaft" },
+    "G": { "item": "minecraft:gold_ingot" },
+    "C": { "item": "create:cogwheel" }
+  },
+  "result": { "id": "ironman:reactor_upgrade_mk1", "count": 1 }
+}

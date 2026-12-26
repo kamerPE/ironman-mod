@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RUR",
+    "UCU",
+    "RUR"
+  ],
+  "key": {
+    "R": { "item": "minecraft:redstone" },
+    "U": { "item": "ironman:reactor_upgrade_mk1" },
+    "C": { "item": "create:large_cogwheel" }
+  },
+  "result": { "id": "ironman:reactor_upgrade_mk2", "count": 1 }
+}
